@@ -16,7 +16,7 @@ header .pc_nav .gnb > li {font-size: 20px; position: relative; }
 header .pc_nav .gnb > li > a {color: #fff; padding: 5px 25px; display: block; }
 header .pc_nav .gnb li:hover > a {text-decoration: underline; text-underline-position:under} 
 
-header .pc_nav .gnb li .lnb {position: absolute; width: 130%; left: 50%; transform: translateX(-50%); padding: 10px 0; }
+header .pc_nav .gnb li .lnb {position: absolute; width: 130%; left: 50%; transform: translateX(-50%); padding: 10px 0; display: none;}
 header .pc_nav .gnb li .lnb a {color: #ccc; font-size: 18px; text-align: center; display: block; padding: 10px 0;}
 header .pc_nav .gnb li .lnb a:hover {color: #fff;}
 
@@ -143,8 +143,8 @@ footer {background: #222; padding: 100px 0;}
 
 
 .login .content .input_box input {height: 50px; border: 1px solid #ddd; border-radius:7px; width: 100%; text-indent: 10px; font-size: 18px; color: #444;}
-.login .content .input_box input:focus {border: 1px solid red;}
-.login .content .input_box input::placeholder {font-size: 16px; color: #bbb; }
+input:focus {border: 1px solid red !important;}
+input::placeholder {font-size: 16px !important;; color: #bbb !important;; }
 
 .login .content .link_box {height: 50px; display: flex; justify-content: space-between; align-items: center;}
 .login .content .link_box .id_save {display: flex; align-items: center; color: #444}
@@ -178,7 +178,50 @@ footer {background: #222; padding: 100px 0;}
 .btn_join {width: 50%; background: #ba49ab; margin-top: 30px; }
 
 
+/* 회원가입 */
+.join {background: #F5F6F8;}
+.join .content {max-width: 1000px; padding: 40px; background: #fff; margin: 0 auto;}
 
+.join h3 {font-size: 24px; color: #333; border-bottom: 1px solid #ddd; height: 50px; margin-bottom: 30px;}
+.join h3 span {font-size: 14px; font-weight: normal; color: #ff6614}
+.join .join_wrap {}
+.join .join_wrap ul {}
+.join .join_wrap ul li {display: flex; align-items: center; padding: 7px 0; }
+.join .join_wrap ul li label {font-size: 18px; width: 180px; flex-shrink: 0;}
+.join .join_wrap ul li.pilsu label:before {content: "*"; color: #ff6614; margin-right: 4px;}
+.join .join_wrap ul li .textbox {flex-grow: 1; display: flex; align-items: center; gap: 5px;}
+.join .join_wrap ul li .textbox input {height: 40px; width: 100%; border: 1px solid #ccc; border-radius: 7px; font-size: 18px; text-indent: 10px;}
+.join .join_wrap ul li .textbox input::placeholder {color: #bbb;}
+
+.join .join_wrap ul li .textbox input.small_input {max-width: 400px;}
+
+.join .join_wrap ul li .id_check {font-size: 13px; display: inline-block;}
+
+.join .join_wrap ul li input[type="radio"] {height: 20px; width: 20px; margin-right: 7px;}
+.join .join_wrap ul li input[type="checkbox"] {height: 20px; width: 20px; margin-right: 7px;}
+.join .join_wrap ul li .textbox .echi {display: flex;}
+.join .join_wrap ul li .textbox .echi li {margin-right: 15px;}
+.join .join_wrap ul li .textbox .echi li label {width:auto; display: flex; align-items: center;}
+.join .join_wrap ul li textarea {width: 100%; height: 250px; border-radius: 7px; border: 1px solid #ccc; font-size: 16px; padding: 10px; font-family: 'Pretendard-Regular'; line-height: 1.8; color: #555; ;}
+.join .join_wrap ul li textarea:focus {border: 1px solid red; }
+
+
+.join .join_wrap ul li .rule {width: 100%; height: 250px; border-radius: 7px; border: 1px solid #ccc; font-size: 16px; padding: 10px; font-family: 'Pretendard-Regular'; line-height: 1.8; color: #555; overflow: auto; white-space: pre-wrap;}
+.join .join_wrap ul li .rule:focus {border: 1px solid red; }
+
+.btn_box {display: flex; justify-content: center; margin: 50px 0;}
+.btn_submit {background: #204A88; }
+.join .btn_submit {width: 50%;}
+.rule::-webkit-scrollbar { 
+	width: 4px;
+}
+.rule::-webkit-scrollbar-thumb { 
+	background-color: #C6C6C6;
+    border-radius: 3px;
+}
+  .rule::-webkit-scrollbar-track {
+    background-color: #000;
+  }
 /* 태블릿 */
 @media screen and (max-width:1100px) {
     #section1,#section2,#section3 {padding: 100px 0;}
